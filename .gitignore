@@ -1,0 +1,15 @@
+# Android Studio
+.idea/
+.kotlin/
+.gradle/
+build/
+local.properties
+*.iml
+
+# Android
+/captures
+.externalNativeBuild
+.cxx
+
+# macOS
+.DS_Store
